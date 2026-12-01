@@ -15,7 +15,7 @@ tags:
 
 ## Landing Workshop e viaggi
 
-Le schede Maven Filters, H&Y Filters, BrightinStar e Vanguard usano le immagini fornite da Davide per la sezione sconti.
+Le schede Maven Filters, H&Y Filters, BrightinStar, Vanguard e RCE Foto usano le immagini fornite da Davide per la sezione sconti.
 
 In fondo alla landing locale è stata aggiunta una sezione con quattro link affiliati (Move Shoot Move, Maven, H&Y e BrightinStar) e i codici Vanguard e RCE Foto già presenti sul sito. Le immagini riusano gli asset locali a scopo illustrativo. La pagina resta in anteprima.
 
