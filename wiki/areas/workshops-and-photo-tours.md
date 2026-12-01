@@ -15,6 +15,8 @@ tags:
 
 ## Landing Workshop e viaggi
 
+In fondo alla landing locale è stata aggiunta una sezione con quattro link affiliati (Move Shoot Move, Maven, H&Y e BrightinStar) e i codici Vanguard e RCE Foto già presenti sul sito. Le immagini riusano gli asset locali a scopo illustrativo. La pagina resta in anteprima.
+
 La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima avventura!» e riunisce nove workshop 2027, quattro viaggi e la Nuova Zelanda sotto «Progetti 2028». I titoli aprono le schede nella stessa tab. Ogni pulsante informazioni apre una mail con l’oggetto dell’evento e il pulsante finale porta al One-to-One sul campo. Le quote dei workshop 2027 restano da definire.
 
 ## Calendario 2027 Rev.A in preparazione
