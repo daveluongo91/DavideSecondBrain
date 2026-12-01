@@ -15,6 +15,8 @@ tags:
 
 ## Landing Workshop e viaggi
 
+Uniformato in locale il caricamento CookieYes sulle 54 pagine pubbliche IT/EN. La landing include anche il comando per riaprire le preferenze. La persistenza della scelta è gestita da CookieYes e va verificata sul dominio configurato dopo il rilascio.
+
 Le schede Maven Filters, H&Y Filters, BrightinStar, Vanguard e RCE Foto usano le immagini fornite da Davide per la sezione sconti.
 
 In fondo alla landing locale è stata aggiunta una sezione con quattro link affiliati (Move Shoot Move, Maven, H&Y e BrightinStar) e i codici Vanguard e RCE Foto già presenti sul sito. Le immagini riusano gli asset locali a scopo illustrativo. La pagina resta in anteprima.
