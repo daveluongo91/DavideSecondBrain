@@ -15,6 +15,8 @@ tags:
 
 ## Landing Workshop e viaggi
 
+La fascia d’apertura usa la panoramica scelta da Davide, in una copia JPEG da 1920 px. Una sfumatura dietro al titolo lascia visibile la fotografia e migliora la leggibilità.
+
 Uniformato in locale il caricamento CookieYes sulle 54 pagine pubbliche IT/EN. La landing include anche il comando per riaprire le preferenze. La persistenza della scelta è gestita da CookieYes e va verificata sul dominio configurato dopo il rilascio.
 
 Le schede Maven Filters, H&Y Filters, BrightinStar, Vanguard e RCE Foto usano le immagini fornite da Davide per la sezione sconti.
