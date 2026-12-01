@@ -15,6 +15,8 @@ tags:
 
 ## Progetto Timelapsing
 
+La scheda Neewer mostra la foto originale dello slider con una maschera trasparente che esclude gli accessori in basso a destra.
+
 Creata in locale la pagina `timelapsing.html`, collegata dalla scheda della home italiana. Include il video del Nivolet, il racconto in prima persona, il corredo con scontorni Syrp, Sirui e SHARGE e i quattro loghi ufficiali dei software. Il pulsante apre una mail a `info@davideluongo.it` con oggetto `timelapse course`. Resta da completare la foto del Neewer senza gli accessori.
 
 ## Landing Workshop e viaggi
