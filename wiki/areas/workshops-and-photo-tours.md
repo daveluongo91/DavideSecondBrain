@@ -13,6 +13,10 @@ tags:
 
 # Workshop e photo tour
 
+## Landing Workshop e viaggi
+
+Preparata in locale la pagina `workshop-e-viaggi.html`. Riunisce nove workshop 2027, cinque viaggi e la scheda storica delle Foreste Casentinesi. I titoli aprono le singole schede nella stessa tab e ogni pulsante informazioni apre una mail con l’oggetto dell’evento. Le quote dei workshop 2027 restano da definire.
+
 ## Calendario 2027 Rev.A in preparazione
 
 Audit del database locale in sola lettura: individuati cinque workshop di prova creati dai test dei pagamenti e due schede 2026 ritirate ancora segnate come attive (Conero e Friuli). Nessuna delle sette ha prenotazioni collegate nel database esaminato. Prima della rimozione vanno controllati anche gli altri riferimenti. I test amministrativi dei pagamenti ora usano un database in memoria e SiteManager conteggia le bozze 2027 tra i workshop. Verifica locale: 11 test superati.
