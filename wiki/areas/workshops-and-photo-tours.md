@@ -15,7 +15,7 @@ tags:
 
 ## Landing Workshop e viaggi
 
-Preparata in locale la pagina `workshop-e-viaggi.html`. Riunisce nove workshop 2027, cinque viaggi e la scheda storica delle Foreste Casentinesi. I titoli aprono le singole schede nella stessa tab e ogni pulsante informazioni apre una mail con l’oggetto dell’evento. Le quote dei workshop 2027 restano da definire.
+La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima avventura!» e riunisce nove workshop 2027, quattro viaggi e la Nuova Zelanda sotto «Progetti 2028». I titoli aprono le schede nella stessa tab. Ogni pulsante informazioni apre una mail con l’oggetto dell’evento e il pulsante finale porta al One-to-One sul campo. Le quote dei workshop 2027 restano da definire.
 
 ## Calendario 2027 Rev.A in preparazione
 
