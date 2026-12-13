@@ -1752,3 +1752,5 @@ Backend 7bbcb83 attivato sul VPS nella release 7bbcb83-v2. Verificati puntamento
 Collaudo produzione: Aruba SMTP ha accettato una mail di prova inviata dal servizio SiteManager alla casella del sito alle 11:39 CET. PayPal impostato in sandbox ma privo di credenziali; nessun ordine PayPal aperto o catturato. Il collaudo end-to-end richiede le credenziali sandbox.
 
 Confronto PayPal: il file di configurazione attivo del VPS risale al 9 novembre e non è stato sovrascritto dal rilascio di dicembre. La mail di prova è stata ricevuta da Davide; inviata soltanto alla casella del sito.
+
+Controllo pubblico prenotazioni workshop 2027: configurazione PayPal restituisce HTTP 503. Le richieste di informazioni restano distinte dalle prenotazioni con pagamento e conferma del posto.
