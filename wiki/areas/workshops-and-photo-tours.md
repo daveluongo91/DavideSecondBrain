@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Val d’Orcia: nessuna escursione su sentieri. Il programma può variare in base al meteo, con una possibile sessione di astrofotografia a cielo sereno.
+
 La scheda Cipressi della Val d’Orcia usa la copia web di IMG_9106.jpg, già usata in copertina.
 
 Aggiornata l’anteprima Val d’Orcia con quattro foto e le tappe del venerdì nelle Crete Senesi e del sabato in Val d’Orcia. Fattoria Pieve a Salti è indicata come alloggio da confermare. Il programma di domenica resta da definire.
