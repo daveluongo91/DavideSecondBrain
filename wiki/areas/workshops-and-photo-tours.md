@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+I moduli di prenotazione dei nove workshop richiedono nome, cognome, email e telefono. L’API PayPal verifica i dati prima di creare l’ordine. Le schede spiegano che il numero serve per il gruppo WhatsApp del workshop.
+
 Preparata una scheda PDF di una pagina per Val d’Orcia, con tre fotografie, programma del 7–9 maggio, quote con e senza venerdì e contatto email. Alloggio e domenica restano da confermare.
 
 Abilitato in locale il pulsante ufficiale PayPal Pay Later per il pagamento integrale Val d’Orcia, quando PayPal lo rende disponibile. La caparra usa il pulsante PayPal standard. Verifica sandbox e rilascio ancora da fare.
