@@ -1776,3 +1776,5 @@ Predisposto lo stesso checkout per i sei workshop 2027 che hanno già un modulo:
 Pervenuto il file locale per PayPal Live. OAuth di produzione ha restituito HTTP 401; nessuna chiave riportata, nessun ordine creato e nessun cambio della configurazione VPS.
 
 Credenziali PayPal Live accettate con OAuth HTTP 200. Rilasciato c70415a sul VPS e sul sito, con file JavaScript verificati. Il tentativo Live ha ripristinato Sandbox perché manca il webhook obbligatorio. Trovato un caso da collaudare: la notifica di cattura può marcare una prenotazione pagata prima dell’aggiornamento dei posti e dell’invio dell’email. Workshop in bozza, nessun addebito Live.
+
+Release b34ed5d attiva in Sandbox sul VPS. Test isolati superati: webhook prima della risposta, duplicati, un solo posto per conferma, coda email senza doppioni, nessuna cattura con posti esauriti. L’ordine PayPal Sandbox effettivo è CREATED e deve essere approvato da un account compratore di prova prima della cattura e dell’invio delle due email. Live ancora chiuso.
