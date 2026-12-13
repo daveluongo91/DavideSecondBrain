@@ -1754,3 +1754,5 @@ Collaudo produzione: Aruba SMTP ha accettato una mail di prova inviata dal servi
 Confronto PayPal: il file di configurazione attivo del VPS risale al 9 novembre e non è stato sovrascritto dal rilascio di dicembre. La mail di prova è stata ricevuta da Davide; inviata soltanto alla casella del sito.
 
 Controllo pubblico prenotazioni workshop 2027: configurazione PayPal restituisce HTTP 503. Le richieste di informazioni restano distinte dalle prenotazioni con pagamento e conferma del posto.
+
+Indicato il percorso ufficiale PayPal Developer → Apps & Credentials → Sandbox → app REST per recuperare Client ID e Secret. Nessuna credenziale raccolta; collaudo ancora in attesa.
