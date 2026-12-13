@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Lerici e Tellaro: adattato il cronoprogramma del 2026 alla scheda locale del 27–28 febbraio 2027. Incluse le sessioni sul mare, tramonto, alba da San Terenzo, star trail facoltativo e revisione in Camera Raw o Lightroom.
+
 Lerici e Tellaro: inserite nella pagina locale quattro immagini pubbliche dei post Instagram indicati da Davide. Per il primo carosello è stata usata l’anteprima esposta da Instagram; l’indice esatto non è verificabile dai metadati pubblici.
 
 Rocca Calascio: aggiornate quattro fotografie e riscritta l’anteprima attorno a un unico spot, dal tramonto alla sessione di astrofotografia prevista con meteo favorevole. Quota €349.
