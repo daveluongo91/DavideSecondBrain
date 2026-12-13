@@ -1768,3 +1768,5 @@ PayPal Sandbox: OAuth riuscito e configurazione attivata sul VPS. PayPal ha acce
 Creato con il codice backend un ordine PayPal Sandbox da 50 EUR per Val d’Orcia, su database isolato e posti fittizi. Totale 324 EUR e saldo 274 EUR verificati. In attesa dell’approvazione dell’acquirente di prova. Verificato anche il preflight: l’origine del sito pubblico non è ancora abilitata dal VPS.
 
 Preparato in locale il collegamento checkout tra sito e VPS, con abilitazione del pulsante soltanto per Live e workshop attivo con disponibilità. Verifica endpoint: le schede workshop 2027 interrogate restituiscono 404 sul VPS. Restano da configurare credenziali Live, origine del sito e capienza del workshop da aprire.
+
+Creati e verificati sul VPS gli otto workshop nazionali 2027, in bozza, con capienza e disponibilità di 8 posti ciascuno. Val d’Orcia 449 EUR, altri workshop 349 EUR. Nessuna vendita aperta. In attesa delle nuove credenziali Live.
