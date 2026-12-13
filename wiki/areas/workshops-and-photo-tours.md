@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Val d’Orcia: aggiornati in locale rimborsi, avvisi ultimi posti e modulo informazioni con scelta Davide/Mauro. Il checkout calcola lato server €449 con venerdì o €324 senza, caparra €50 e residuo rispettivamente €399 o €274. Sei test mirati passati con PayPal e SMTP simulati. Per il collaudo con i servizi esterni servono configurazione sandbox, SMTP e una scheda evento attiva nell’ambiente di test.
+
 Val d’Orcia: nessuna escursione su sentieri. Il programma può variare in base al meteo, con una possibile sessione di astrofotografia a cielo sereno.
 
 La scheda Cipressi della Val d’Orcia usa la copia web di IMG_9106.jpg, già usata in copertina.
