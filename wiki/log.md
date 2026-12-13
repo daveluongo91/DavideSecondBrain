@@ -1744,3 +1744,5 @@ Ricostruita in locale la pagina Cinque Terre con date 20–21 marzo 2027, quota 
 Pubblicato su Aruba il frontend 896e868, già su GitHub. Salvato il backup delle tre pagine sostituite. Verificata la corrispondenza dei sette file pubblici al pacchetto di rilascio, oltre alla landing /workshop-e-viaggi.html e al link verso Cinque Terre.
 
 Attivazione del backend in attesa di autenticazione sudo. Il pacchetto sul VPS è pronto. Il percorso di recupero delle credenziali iniziali è documentato nel report SiteManager del 6 novembre. Nessuna credenziale copiata nel log.
+
+SiteManager risponde su /api/health. Corretto il controllo della procedura di rilascio, che usava /health, e adeguata l’estrazione agli strumenti presenti sul VPS. Pacchetto verificato; nuova attivazione in attesa di sudo.
