@@ -1736,3 +1736,7 @@ Registro cronologico append-only delle modifiche principali.
 Preparato e inviato a GitHub SitoDave-Release il commit 7bbcb83. Comprende home IT/EN, calendario e pagine workshop 2027, landing Workshop e Viaggi, Timelapsing e modifiche al backend di prenotazione. Pacchetti frontend e backend e registro di ripresa salvati localmente. Controllo sintattico superato per entrambi i JavaScript dei workshop. Accesso SSH diretto al VPS da completare. Consultare il registro locale per l’esito di pubblicazione su Aruba.
 
 Frontend estratto su Aruba e cache svuotata. Tutti i 52 file del pacchetto corrispondono alle risposte pubbliche. Le 13 pagine sostituite hanno un backup locale. Le rimozioni dei media sono registrate nel repository; quelle sull’hosting restano da applicare. Il pacchetto backend e la procedura di rilascio sono già sul VPS e l’impronta del pacchetto è stata verificata. L’attivazione richiede la password sudo dell’utente amministrativo.
+
+### 2026-12-13 — Correzioni Cinque Terre e Timelapsing
+
+Ricostruita in locale la pagina Cinque Terre con date 20–21 marzo 2027, quota €349, Mauro Boccali e quattro foto. Tolto il segnaposto anche dalle home IT/EN. Il programma dettagliato non è stato recuperato dalla cartella disponibile. Reso cliccabile il video della scheda Timelapsing su entrambe le home, con collegamento alla pagina del progetto.
