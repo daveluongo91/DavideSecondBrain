@@ -1746,3 +1746,5 @@ Pubblicato su Aruba il frontend 896e868, già su GitHub. Salvato il backup delle
 Attivazione del backend in attesa di autenticazione sudo. Il pacchetto sul VPS è pronto. Il percorso di recupero delle credenziali iniziali è documentato nel report SiteManager del 6 novembre. Nessuna credenziale copiata nel log.
 
 SiteManager risponde su /api/health. Corretto il controllo della procedura di rilascio, che usava /health, e adeguata l’estrazione agli strumenti presenti sul VPS. Pacchetto verificato; nuova attivazione in attesa di sudo.
+
+Backend 7bbcb83 attivato sul VPS nella release 7bbcb83-v2. Verificati puntamento, servizio attivo e status ok su /api/health via HTTPS in produzione. Nessuna transazione reale eseguita.
