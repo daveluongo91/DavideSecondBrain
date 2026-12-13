@@ -1756,3 +1756,5 @@ Confronto PayPal: il file di configurazione attivo del VPS risale al 9 novembre 
 Controllo pubblico prenotazioni workshop 2027: configurazione PayPal restituisce HTTP 503. Le richieste di informazioni restano distinte dalle prenotazioni con pagamento e conferma del posto.
 
 Indicato il percorso ufficiale PayPal Developer → Apps & Credentials → Sandbox → app REST per recuperare Client ID e Secret. Nessuna credenziale raccolta; collaudo ancora in attesa.
+
+Controllo delle tracce storiche PayPal: la wiki distingue il sandbox del backend FastAPI dal checkout PHP Live delle vecchie landing. Nessuna credenziale sandbox recuperata dai file locali esaminati. Configurazione VPS invariata.
