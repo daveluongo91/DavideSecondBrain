@@ -1774,3 +1774,5 @@ Creati e verificati sul VPS gli otto workshop nazionali 2027, in bozza, con capi
 Predisposto lo stesso checkout per i sei workshop 2027 che hanno già un modulo: apertura solo quando PayPal è Live e l’evento è attivo con disponibilità. Piemonte e Dardagna/Lago Santo hanno pagine Coming Soon. Chiavi Live non ancora presenti; nessuna vendita aperta.
 
 Pervenuto il file locale per PayPal Live. OAuth di produzione ha restituito HTTP 401; nessuna chiave riportata, nessun ordine creato e nessun cambio della configurazione VPS.
+
+Credenziali PayPal Live accettate con OAuth HTTP 200. Rilasciato c70415a sul VPS e sul sito, con file JavaScript verificati. Il tentativo Live ha ripristinato Sandbox perché manca il webhook obbligatorio. Trovato un caso da collaudare: la notifica di cattura può marcare una prenotazione pagata prima dell’aggiornamento dei posti e dell’invio dell’email. Workshop in bozza, nessun addebito Live.
