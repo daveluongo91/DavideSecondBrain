@@ -1770,3 +1770,5 @@ Creato con il codice backend un ordine PayPal Sandbox da 50 EUR per Val d’Orci
 Preparato in locale il collegamento checkout tra sito e VPS, con abilitazione del pulsante soltanto per Live e workshop attivo con disponibilità. Verifica endpoint: le schede workshop 2027 interrogate restituiscono 404 sul VPS. Restano da configurare credenziali Live, origine del sito e capienza del workshop da aprire.
 
 Creati e verificati sul VPS gli otto workshop nazionali 2027, in bozza, con capienza e disponibilità di 8 posti ciascuno. Val d’Orcia 449 EUR, altri workshop 349 EUR. Nessuna vendita aperta. In attesa delle nuove credenziali Live.
+
+Predisposto lo stesso checkout per i sei workshop 2027 che hanno già un modulo: apertura solo quando PayPal è Live e l’evento è attivo con disponibilità. Piemonte e Dardagna/Lago Santo hanno pagine Coming Soon. Chiavi Live non ancora presenti; nessuna vendita aperta.
