@@ -1762,3 +1762,5 @@ Controllo delle tracce storiche PayPal: la wiki distingue il sandbox del backend
 Letto il file locale fornito da Davide senza esporre le chiavi. PayPal Sandbox ha rifiutato la verifica OAuth. Configurazione del VPS invariata; verificare che entrambe le credenziali appartengano all’app nella scheda Sandbox.
 
 Controprova sull’endpoint OAuth PayPal Sandbox: HTTP 401 invalid_client anche dopo l’aggiornamento del file. Il prefisso del Client ID coincide ancora con l’app precedentemente osservata nella scheda Live. Nessun valore riportato; VPS invariato.
+
+PayPal Sandbox: OAuth riuscito e configurazione attivata sul VPS. PayPal ha accettato tre ordini di prova Val d’Orcia da 50, 324 e 449 EUR, con link di approvazione e senza cattura. L’endpoint checkout risponde 200 su SiteManager e 404 sul dominio pubblico del sito. Nessun checkout live attivato.
