@@ -1766,3 +1766,5 @@ Controprova sull’endpoint OAuth PayPal Sandbox: HTTP 401 invalid_client anche 
 PayPal Sandbox: OAuth riuscito e configurazione attivata sul VPS. PayPal ha accettato tre ordini di prova Val d’Orcia da 50, 324 e 449 EUR, con link di approvazione e senza cattura. L’endpoint checkout risponde 200 su SiteManager e 404 sul dominio pubblico del sito. Nessun checkout live attivato.
 
 Creato con il codice backend un ordine PayPal Sandbox da 50 EUR per Val d’Orcia, su database isolato e posti fittizi. Totale 324 EUR e saldo 274 EUR verificati. In attesa dell’approvazione dell’acquirente di prova. Verificato anche il preflight: l’origine del sito pubblico non è ancora abilitata dal VPS.
+
+Preparato in locale il collegamento checkout tra sito e VPS, con abilitazione del pulsante soltanto per Live e workshop attivo con disponibilità. Verifica endpoint: le schede workshop 2027 interrogate restituiscono 404 sul VPS. Restano da configurare credenziali Live, origine del sito e capienza del workshop da aprire.
