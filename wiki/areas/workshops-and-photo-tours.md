@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Aggiornamento locale: ritirato Alpi 2027, sostituito da Friuli il 25–26 settembre a €349, senza appuntamento a novembre. Adattati dal 2026 i programmi Friuli e Dardagna–Doccione. Home IT/EN, landing bio e Page Manager aggiornati a otto appuntamenti. Piemonte, Cinque Terre e Dardagna–Lago Santo sono in anteprima Coming soon con contatto informazioni.
+
 Lerici e Tellaro: adattato il cronoprogramma del 2026 alla scheda locale del 27–28 febbraio 2027. Incluse le sessioni sul mare, tramonto, alba da San Terenzo, star trail facoltativo e revisione in Camera Raw o Lightroom.
 
 Lerici e Tellaro: inserite nella pagina locale quattro immagini pubbliche dei post Instagram indicati da Davide. Per il primo carosello è stata usata l’anteprima esposta da Instagram; l’indice esatto non è verificabile dai metadati pubblici.
@@ -53,7 +55,7 @@ La scheda Cipressi della Val d’Orcia usa la copia web di IMG_9106.jpg, già us
 
 Aggiornata l’anteprima Val d’Orcia con quattro foto e le tappe del venerdì nelle Crete Senesi e del sabato in Val d’Orcia. Fattoria Pieve a Salti è indicata come alloggio da confermare. Il programma di domenica resta da definire.
 
-Quote in landing bio e nelle schede locali: €349 per i sette workshop di due giorni, inclusi Cinque Terre e Rocca Calascio. €449 per i workshop di tre giorni, Val d’Orcia e Friuli. Iscrizioni ancora chiuse.
+Quote in landing bio e nelle schede locali: €349 per i sette workshop di due giorni, incluso Friuli nel nuovo slot, e €449 per Val d’Orcia, di tre giorni. Iscrizioni ancora chiuse.
 
 Audit del database locale in sola lettura: individuati cinque workshop di prova creati dai test dei pagamenti e due schede 2026 ritirate ancora segnate come attive (Conero e Friuli). Nessuna delle sette ha prenotazioni collegate nel database esaminato. Prima della rimozione vanno controllati anche gli altri riferimenti. I test amministrativi dei pagamenti ora usano un database in memoria e SiteManager conteggia le bozze 2027 tra i workshop. Verifica locale: 11 test superati.
 
