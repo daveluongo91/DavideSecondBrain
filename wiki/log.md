@@ -1780,3 +1780,5 @@ Credenziali PayPal Live accettate con OAuth HTTP 200. Rilasciato c70415a sul VPS
 Release b34ed5d attiva in Sandbox sul VPS. Test isolati superati: webhook prima della risposta, duplicati, un solo posto per conferma, coda email senza doppioni, nessuna cattura con posti esauriti. L’ordine PayPal Sandbox effettivo è CREATED e deve essere approvato da un account compratore di prova prima della cattura e dell’invio delle due email. Live ancora chiuso.
 
 Collaudo PayPal Sandbox riuscito: caparra di 50 EUR acquisita, prenotazione confermata, posti di prova 2 → 1 e due email accettate da Aruba SMTP. Webhook Live registrato; HTTPS e preflight verificati. Aperte le prenotazioni per sei workshop con 8 posti ciascuno; Piemonte e Dardagna/Lago Santo restano in bozza. Nessun addebito reale di prova.
+
+Controverifica pubblica: landing HTTP 200, checkout Live in EUR, sei workshop attivi con 8 posti ciascuno, Piemonte e Dardagna/Lago Santo ancora in bozza.
