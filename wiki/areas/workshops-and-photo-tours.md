@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Preparata una scheda PDF di una pagina per Val d’Orcia, con tre fotografie, programma del 7–9 maggio, quote con e senza venerdì e contatto email. Alloggio e domenica restano da confermare.
+
 Abilitato in locale il pulsante ufficiale PayPal Pay Later per il pagamento integrale Val d’Orcia, quando PayPal lo rende disponibile. La caparra usa il pulsante PayPal standard. Verifica sandbox e rilascio ancora da fare.
 
 Val d’Orcia: aggiornati in locale rimborsi, avvisi ultimi posti e modulo informazioni con scelta Davide/Mauro. Il checkout calcola lato server €449 con venerdì o €324 senza, caparra €50 e residuo rispettivamente €399 o €274. Sei test mirati passati con PayPal e SMTP simulati. Per il collaudo con i servizi esterni servono configurazione sandbox, SMTP e una scheda evento attiva nell’ambiente di test.
