@@ -1772,3 +1772,5 @@ Preparato in locale il collegamento checkout tra sito e VPS, con abilitazione de
 Creati e verificati sul VPS gli otto workshop nazionali 2027, in bozza, con capienza e disponibilità di 8 posti ciascuno. Val d’Orcia 449 EUR, altri workshop 349 EUR. Nessuna vendita aperta. In attesa delle nuove credenziali Live.
 
 Predisposto lo stesso checkout per i sei workshop 2027 che hanno già un modulo: apertura solo quando PayPal è Live e l’evento è attivo con disponibilità. Piemonte e Dardagna/Lago Santo hanno pagine Coming Soon. Chiavi Live non ancora presenti; nessuna vendita aperta.
+
+Pervenuto il file locale per PayPal Live. OAuth di produzione ha restituito HTTP 401; nessuna chiave riportata, nessun ordine creato e nessun cambio della configurazione VPS.
