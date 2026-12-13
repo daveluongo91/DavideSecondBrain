@@ -1760,3 +1760,5 @@ Indicato il percorso ufficiale PayPal Developer → Apps & Credentials → Sandb
 Controllo delle tracce storiche PayPal: la wiki distingue il sandbox del backend FastAPI dal checkout PHP Live delle vecchie landing. Nessuna credenziale sandbox recuperata dai file locali esaminati. Configurazione VPS invariata.
 
 Letto il file locale fornito da Davide senza esporre le chiavi. PayPal Sandbox ha rifiutato la verifica OAuth. Configurazione del VPS invariata; verificare che entrambe le credenziali appartengano all’app nella scheda Sandbox.
+
+Controprova sull’endpoint OAuth PayPal Sandbox: HTTP 401 invalid_client anche dopo l’aggiornamento del file. Il prefisso del Client ID coincide ancora con l’app precedentemente osservata nella scheda Live. Nessun valore riportato; VPS invariato.
