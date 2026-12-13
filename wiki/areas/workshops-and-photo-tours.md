@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Rocca Calascio: aggiornate quattro fotografie e riscritta l’anteprima attorno a un unico spot, dal tramonto alla sessione di astrofotografia prevista con meteo favorevole. Quota €349.
+
 I moduli di prenotazione dei nove workshop richiedono nome, cognome, email e telefono. L’API PayPal verifica i dati prima di creare l’ordine. Le schede spiegano che il numero serve per il gruppo WhatsApp del workshop.
 
 Preparata una scheda PDF di una pagina per Val d’Orcia, con tre fotografie, programma del 7–9 maggio, quote con e senza venerdì e contatto email. Alloggio e domenica restano da confermare.
