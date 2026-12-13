@@ -1764,3 +1764,5 @@ Letto il file locale fornito da Davide senza esporre le chiavi. PayPal Sandbox h
 Controprova sull’endpoint OAuth PayPal Sandbox: HTTP 401 invalid_client anche dopo l’aggiornamento del file. Il prefisso del Client ID coincide ancora con l’app precedentemente osservata nella scheda Live. Nessun valore riportato; VPS invariato.
 
 PayPal Sandbox: OAuth riuscito e configurazione attivata sul VPS. PayPal ha accettato tre ordini di prova Val d’Orcia da 50, 324 e 449 EUR, con link di approvazione e senza cattura. L’endpoint checkout risponde 200 su SiteManager e 404 sul dominio pubblico del sito. Nessun checkout live attivato.
+
+Creato con il codice backend un ordine PayPal Sandbox da 50 EUR per Val d’Orcia, su database isolato e posti fittizi. Totale 324 EUR e saldo 274 EUR verificati. In attesa dell’approvazione dell’acquirente di prova. Verificato anche il preflight: l’origine del sito pubblico non è ancora abilitata dal VPS.
