@@ -1730,3 +1730,7 @@ Registro cronologico append-only delle modifiche principali.
 
 - Confrontati il registro e le schede operative con la cronologia del sito fino a `e11ef88`. Il registro copre già il ritiro di Conero, il recupero password via email, gli articoli SIGMA, i rilasci bilingui, l’ADV Vanguard, la partita IVA e il portfolio Wedding.
 - Aggiornate le schede operative con la pubblicazione di Azzorre e del calendario 2027 e con i riferimenti alle pagine Wedding. Gli stati di pubblicazione derivano dalle verifiche registrate durante i rilasci.
+
+### 2026-12-13 — Rilascio workshop 2027, landing e Timelapsing
+
+Preparato e inviato a GitHub SitoDave-Release il commit 7bbcb83. Comprende home IT/EN, calendario e pagine workshop 2027, landing Workshop e Viaggi, Timelapsing e modifiche al backend di prenotazione. Pacchetti frontend e backend e registro di ripresa salvati localmente. Controllo sintattico superato per entrambi i JavaScript dei workshop. Accesso SSH diretto al VPS da completare. Consultare il registro locale per l’esito di pubblicazione su Aruba.
