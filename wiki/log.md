@@ -1740,3 +1740,5 @@ Frontend estratto su Aruba e cache svuotata. Tutti i 52 file del pacchetto corri
 ### 2026-12-13 — Correzioni Cinque Terre e Timelapsing
 
 Ricostruita in locale la pagina Cinque Terre con date 20–21 marzo 2027, quota €349, Mauro Boccali e quattro foto. Tolto il segnaposto anche dalle home IT/EN. Il programma dettagliato non è stato recuperato dalla cartella disponibile. Reso cliccabile il video della scheda Timelapsing su entrambe le home, con collegamento alla pagina del progetto.
+
+Pubblicato su Aruba il frontend 896e868, già su GitHub. Salvato il backup delle tre pagine sostituite. Verificata la corrispondenza dei sette file pubblici al pacchetto di rilascio, oltre alla landing /workshop-e-viaggi.html e al link verso Cinque Terre.
