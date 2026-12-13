@@ -1758,3 +1758,5 @@ Controllo pubblico prenotazioni workshop 2027: configurazione PayPal restituisce
 Indicato il percorso ufficiale PayPal Developer → Apps & Credentials → Sandbox → app REST per recuperare Client ID e Secret. Nessuna credenziale raccolta; collaudo ancora in attesa.
 
 Controllo delle tracce storiche PayPal: la wiki distingue il sandbox del backend FastAPI dal checkout PHP Live delle vecchie landing. Nessuna credenziale sandbox recuperata dai file locali esaminati. Configurazione VPS invariata.
+
+Letto il file locale fornito da Davide senza esporre le chiavi. PayPal Sandbox ha rifiutato la verifica OAuth. Configurazione del VPS invariata; verificare che entrambe le credenziali appartengano all’app nella scheda Sandbox.
