@@ -1748,3 +1748,5 @@ Attivazione del backend in attesa di autenticazione sudo. Il pacchetto sul VPS Ã
 SiteManager risponde su /api/health. Corretto il controllo della procedura di rilascio, che usava /health, e adeguata lâ€™estrazione agli strumenti presenti sul VPS. Pacchetto verificato; nuova attivazione in attesa di sudo.
 
 Backend 7bbcb83 attivato sul VPS nella release 7bbcb83-v2. Verificati puntamento, servizio attivo e status ok su /api/health via HTTPS in produzione. Nessuna transazione reale eseguita.
+
+Collaudo produzione: Aruba SMTP ha accettato una mail di prova inviata dal servizio SiteManager alla casella del sito alle 11:39 CET. PayPal impostato in sandbox ma privo di credenziali; nessun ordine PayPal aperto o catturato. Il collaudo end-to-end richiede le credenziali sandbox.
