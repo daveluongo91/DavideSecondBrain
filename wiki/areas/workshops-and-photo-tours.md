@@ -43,7 +43,7 @@ La scheda Cipressi della Val d’Orcia usa la copia web di IMG_9106.jpg, già us
 
 Aggiornata l’anteprima Val d’Orcia con quattro foto e le tappe del venerdì nelle Crete Senesi e del sabato in Val d’Orcia. Fattoria Pieve a Salti è indicata come alloggio da confermare. Il programma di domenica resta da definire.
 
-Quote da mostrare sulla landing bio e nelle schede locali: €449 per Cinque Terre, Val d’Orcia e Rocca Calascio; €349 per gli altri sei workshop. Iscrizioni ancora chiuse.
+Quote in landing bio e nelle schede locali: €349 per i sette workshop di due giorni, inclusi Cinque Terre e Rocca Calascio. €449 per i workshop di tre giorni, Val d’Orcia e Friuli. Iscrizioni ancora chiuse.
 
 Audit del database locale in sola lettura: individuati cinque workshop di prova creati dai test dei pagamenti e due schede 2026 ritirate ancora segnate come attive (Conero e Friuli). Nessuna delle sette ha prenotazioni collegate nel database esaminato. Prima della rimozione vanno controllati anche gli altri riferimenti. I test amministrativi dei pagamenti ora usano un database in memoria e SiteManager conteggia le bozze 2027 tra i workshop. Verifica locale: 11 test superati.
 
