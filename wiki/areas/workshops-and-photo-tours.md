@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Aggiornata l’anteprima Val d’Orcia con quattro foto e le tappe del venerdì nelle Crete Senesi e del sabato in Val d’Orcia. Fattoria Pieve a Salti è indicata come alloggio da confermare. Il programma di domenica resta da definire.
+
 Quote da mostrare sulla landing bio e nelle schede locali: €449 per Cinque Terre, Val d’Orcia e Rocca Calascio; €349 per gli altri sei workshop. Iscrizioni ancora chiuse.
 
 Audit del database locale in sola lettura: individuati cinque workshop di prova creati dai test dei pagamenti e due schede 2026 ritirate ancora segnate come attive (Conero e Friuli). Nessuna delle sette ha prenotazioni collegate nel database esaminato. Prima della rimozione vanno controllati anche gli altri riferimenti. I test amministrativi dei pagamenti ora usano un database in memoria e SiteManager conteggia le bozze 2027 tra i workshop. Verifica locale: 11 test superati.
