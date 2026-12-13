@@ -33,6 +33,8 @@ La pagina locale `workshop-e-viaggi.html` ha il titolo «Scegli la tua prossima 
 
 ## Calendario 2027 Rev.A in preparazione
 
+Lerici e Tellaro: inserite nella pagina locale quattro immagini pubbliche dei post Instagram indicati da Davide. Per il primo carosello è stata usata l’anteprima esposta da Instagram; l’indice esatto non è verificabile dai metadati pubblici.
+
 Rocca Calascio: aggiornate quattro fotografie e riscritta l’anteprima attorno a un unico spot, dal tramonto alla sessione di astrofotografia prevista con meteo favorevole. Quota €349.
 
 I moduli di prenotazione dei nove workshop richiedono nome, cognome, email e telefono. L’API PayPal verifica i dati prima di creare l’ordine. Le schede spiegano che il numero serve per il gruppo WhatsApp del workshop.
