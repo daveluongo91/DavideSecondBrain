@@ -1782,3 +1782,7 @@ Release b34ed5d attiva in Sandbox sul VPS. Test isolati superati: webhook prima 
 Collaudo PayPal Sandbox riuscito: caparra di 50 EUR acquisita, prenotazione confermata, posti di prova 2 → 1 e due email accettate da Aruba SMTP. Webhook Live registrato; HTTPS e preflight verificati. Aperte le prenotazioni per sei workshop con 8 posti ciascuno; Piemonte e Dardagna/Lago Santo restano in bozza. Nessun addebito reale di prova.
 
 Controverifica pubblica: landing HTTP 200, checkout Live in EUR, sei workshop attivi con 8 posti ciascuno, Piemonte e Dardagna/Lago Santo ancora in bozza.
+
+### 2026-12-14 — ADV Natale con Vanguard
+
+Pubblicato sulla home italiana il popup Natale con Vanguard tramite SiteManager, con video /assets/adv/vanguard-natale-2026.mp4 e pulsante verso https://www.vanguardworld.it/. Campagna dal 14 dicembre 2026 al 7 gennaio 2027 incluso, fuso Europe/Rome. Verificati in produzione riproduzione, chiusura e destinazione. Video nel commit 94efbb4 di SitoDave-Release.
