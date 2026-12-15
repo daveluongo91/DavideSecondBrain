@@ -1786,3 +1786,7 @@ Controverifica pubblica: landing HTTP 200, checkout Live in EUR, sei workshop at
 ### 2026-12-14 — ADV Natale con Vanguard
 
 Pubblicato sulla home italiana il popup Natale con Vanguard tramite SiteManager, con video /assets/adv/vanguard-natale-2026.mp4 e pulsante verso https://www.vanguardworld.it/. Campagna dal 14 dicembre 2026 al 7 gennaio 2027 incluso, fuso Europe/Rome. Verificati in produzione riproduzione, chiusura e destinazione. Video nel commit 94efbb4 di SitoDave-Release.
+
+### 2026-12-15 — Islanda 2027: foche lungo la costa
+
+Aggiornate localmente le pagine IT/EN. Rimossi i riferimenti alle balene e la relativa uscita dalle inclusioni. Inserita la fotografia IMG01623 ottimizzata (1365 × 2048) e descritta la possibilità di osservare e fotografare le foche dalla riva. Modifica del sito in attesa di pubblicazione.
