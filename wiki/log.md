@@ -1794,3 +1794,5 @@ Aggiornate localmente le pagine IT/EN. Rimossi i riferimenti alle balene e la re
 ### 2026-12-15 — PDF regalo nella landing social
 
 Aggiunto in locale il pulsante Riscuoti il tuo regalo prima della lista dei workshop nella landing workshop-e-viaggi.html. Download diretto di Oltre il filtro, PDF originale allegato da Davide. Verificati collegamento, ordine del pulsante e identità del file. Pubblicazione sito in attesa.
+
+Pubblicati su Aruba la landing social con il PDF regalo e Islanda 2027 in italiano e inglese con la foto della foca, come da commit 4bfa88a. Cache svuotata, backup locale delle tre pagine e tutti e cinque i file verificati online rispetto al pacchetto di rilascio.
