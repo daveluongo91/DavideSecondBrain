@@ -1790,3 +1790,7 @@ Pubblicato sulla home italiana il popup Natale con Vanguard tramite SiteManager,
 ### 2026-12-15 — Islanda 2027: foche lungo la costa
 
 Aggiornate localmente le pagine IT/EN. Rimossi i riferimenti alle balene e la relativa uscita dalle inclusioni. Inserita la fotografia IMG01623 ottimizzata (1365 × 2048) e descritta la possibilità di osservare e fotografare le foche dalla riva. Modifica del sito in attesa di pubblicazione.
+
+### 2026-12-15 — PDF regalo nella landing social
+
+Aggiunto in locale il pulsante Riscuoti il tuo regalo prima della lista dei workshop nella landing workshop-e-viaggi.html. Download diretto di Oltre il filtro, PDF originale allegato da Davide. Verificati collegamento, ordine del pulsante e identità del file. Pubblicazione sito in attesa.
