@@ -1800,3 +1800,5 @@ Pubblicati su Aruba la landing social con il PDF regalo e Islanda 2027 in italia
 ### 2026-12-17 — Behind the Shot: Call for Geminids
 
 Aggiornate localmente le home IT/EN con la foto di Pietra Parcellara, il racconto degli imprevisti e i dati di scatto. Layout mobile con titolo e didascalia, foto quadrata e schede tecniche in quest’ordine. Desktop a due colonne. Pubblicazione in attesa.
+
+Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel browser a 390 px su entrambe le home che la foto si carichi e compaia fra la didascalia e le schede tecniche.
