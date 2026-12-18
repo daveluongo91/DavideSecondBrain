@@ -1833,3 +1833,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Corretto in locale il catalogo Excel di SiteManager, che leggeva soltanto una lista con Foreste Casentinesi. Ora legge gli eventi nazionali dal database, comprese le bozze, e conserva la scheda storica. I viaggi internazionali restano fuori.
 - Ogni scheda e il relativo Excel mostrano le richieste di informazioni già archiviate nel CRM per quell’evento, con data, mittente, oggetto e testo. Il modulo salva nel CRM prima dell’invio SMTP. I messaggi inviati fuori dal modulo tramite mailto o dalla casella non sono presenti nel CRM.
 - Verificati con dati fittizi elenco eventi, isolamento tra workshop e generazione Excel con protezione dalle formule. Pubblicazione e verifica browser ancora da eseguire.
+
+### 2026-12-18 · Pubblicazione iscrizioni Excel e richieste workshop
+- Rilascio mirato `7089b5c` pubblicato su GitHub e su SiteManager, con `028ec4a` conservata sul VPS per ripristino.
+- Verificati salute HTTPS, interfaccia servita, nove workshop nel catalogo e generazione di ogni Excel con scheda Richieste informazioni coerente con i messaggi mostrati in SiteManager. API partecipanti e download rispondono 401 senza sessione. Nessun dato personale copiato nella nota.
