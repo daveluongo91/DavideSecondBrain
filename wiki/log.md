@@ -1818,3 +1818,8 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Il catalogo esistente conserva i filtri per articoli, workshop, viaggi e istituzionali. Aggiunto accesso all’editor dei testi per ogni versione HTML esistente IT/EN. Il salvataggio modifica i blocchi di testo semplice e conserva HTML, immagini, script e moduli circostanti. Un controllo della revisione rifiuta i salvataggi su copie superate.
 - Valido per la copia locale di SiteManager. API, salvataggio su file temporaneo, escaping, conservazione dell’HTML e conflitti verificati. Interfaccia browser e pubblicazione Aruba ancora da collaudare.
 - Il generatore articoli imposta canonical, descrizione, Open Graph e dati BlogPosting. Restano da implementare il flusso completo di creazione e rimozione per viaggi e workshop, l’allineamento dei riferimenti pubblici, metadata coerenti sulle modifiche visuali e la pubblicazione su Aruba con ripristino.
+
+### 2026-12-18 · Insights per categoria e per pagina
+- SiteManager mostra la distribuzione delle visualizzazioni tra articoli, workshop, viaggi e altre pagine. Il filtro del dettaglio usa lo stesso periodo del riepilogo. Ogni pagina vista mostra titolo, URL, visualizzazioni, unici stimati, quota del traffico e visualizzazioni per sorgente.
+- Le varianti con `index.html` e slash finale sono riunite. Le versioni italiana e inglese restano consultabili per singolo indirizzo. I dati sono ricavati dalle visite già registrate, senza nuovi tracker.
+- Il PDF settimanale include i totali per categoria e mostra le visualizzazioni effettive nella classifica pagine. Test locale con database temporaneo superato per periodi, classificazione, sorgenti, alias e PDF. Verifica browser e pubblicazione ancora da eseguire.
