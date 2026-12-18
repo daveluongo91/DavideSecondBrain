@@ -1802,3 +1802,9 @@ Pubblicati su Aruba la landing social con il PDF regalo e Islanda 2027 in italia
 Aggiornate localmente le home IT/EN con la foto di Pietra Parcellara, il racconto degli imprevisti e i dati di scatto. Layout mobile con titolo e didascalia, foto quadrata e schede tecniche in quest’ordine. Desktop a due colonne. Pubblicazione in attesa.
 
 Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel browser a 390 px su entrambe le home che la foto si carichi e compaia fra la didascalia e le schede tecniche.
+
+### 2026-12-18 · Download della guida «Oltre il filtro»
+- Modifica collaudata in locale in `L:\Sito_Dave_Opt`: il pulsante regalo della landing pubblica punterà al download del SiteManager. In anteprima locale il pulsante conserva il PDF statico.
+- Insights e il PDF settimanale mostrano le richieste di download e i visitatori unici stimati per giorno. Il conteggio esclude richieste parziali, prefetch dichiarati e bot riconoscibili. L'identificativo giornaliero è pseudonimizzato. La stessa persona può ricomparire in giorni diversi.
+- Test con database temporaneo: PDF originale restituito come allegato, due richieste dello stesso browser nello stesso giorno contate come due download e un visitatore stimato, esclusioni e filtri temporali verificati.
+- Pubblicazione da eseguire: aggiornare e verificare prima il SiteManager sul VPS, poi pubblicare il nuovo link della landing su Aruba. Le richieste al vecchio PDF statico possono essere presenti nel Report Documenti di Aruba se il servizio Statistiche era attivo. Il pannello non ha risposto al controllo e non è stato importato alcun dato storico.
