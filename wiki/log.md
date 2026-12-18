@@ -1828,3 +1828,8 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Commit sito `028ec4a` su GitHub e attivo su SiteManager. Rilascio VPS costruito dalla release attiva `b34ed5d`, conservata per ripristino. Health HTTPS, dashboard, JavaScript e servizio di aggregazione sul database di produzione verificati. L’editor visuale è fuori da questo rilascio.
 - Su Aruba pubblicati e confrontati col commit i cinque file di tracciamento e landing. Le copie dei quattro file già presenti sono nella cartella locale temporanea `aruba-before-028ec4a`. Home IT ed EN caricano lo script comune e il PDF regalo risponde dal VPS.
 - Una singola visita tecnica etichettata `verifica_rilascio` è arrivata al database via endpoint pubblico. Il browser di collaudo ha caricato il tracker e il nuovo link del PDF, ma il pannello CookieYes non si è aperto in quella sessione. L’acquisizione tramite consenso reale dal browser resta da verificare. Nessuna importazione storica eseguita.
+
+### 2026-12-18 · Iscrizioni Excel e richieste per workshop
+- Corretto in locale il catalogo Excel di SiteManager, che leggeva soltanto una lista con Foreste Casentinesi. Ora legge gli eventi nazionali dal database, comprese le bozze, e conserva la scheda storica. I viaggi internazionali restano fuori.
+- Ogni scheda e il relativo Excel mostrano le richieste di informazioni già archiviate nel CRM per quell’evento, con data, mittente, oggetto e testo. Il modulo salva nel CRM prima dell’invio SMTP. I messaggi inviati fuori dal modulo tramite mailto o dalla casella non sono presenti nel CRM.
+- Verificati con dati fittizi elenco eventi, isolamento tra workshop e generazione Excel con protezione dalle formule. Pubblicazione e verifica browser ancora da eseguire.
