@@ -1837,3 +1837,9 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-18 · Pubblicazione iscrizioni Excel e richieste workshop
 - Rilascio mirato `7089b5c` pubblicato su GitHub e su SiteManager, con `028ec4a` conservata sul VPS per ripristino.
 - Verificati salute HTTPS, interfaccia servita, nove workshop nel catalogo e generazione di ogni Excel con scheda Richieste informazioni coerente con i messaggi mostrati in SiteManager. API partecipanti e download rispondono 401 senza sessione. Nessun dato personale copiato nella nota.
+
+### 2026-12-27 · Bonifica locale ReverseFrame
+- Aggiornata la copia web dentro ReverseFrame_Container. La configurazione Apache del sito protegge il container e la CSP di ReverseFrame limita script, mappe, font e richieste alle origini necessarie. Restano noindex e accesso diretto senza login.
+- Chiave Google Maps in memoria per la pagina aperta, con rimozione dell'eventuale valore persistito in precedenza. Rendering delle schede con nodi e testo, validazione coordinate Nominatim e service worker limitato agli URL pubblici predefiniti del tool.
+- jsPDF aggiornato a 4.2.1 dal registro npm con verifica d'integrità. Corretto il troncamento dei testi lunghi nel PDF. Verificati sintassi JS, file della cache, esclusione delle URL non previste e generazione PDF di prova.
+- Nessuna pubblicazione. Prima del rilascio verificare header effettivi Aruba, mappe con chiave Google abilitata, PDF completo e modalità offline nel browser.
