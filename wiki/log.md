@@ -1843,3 +1843,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Chiave Google Maps in memoria per la pagina aperta, con rimozione dell'eventuale valore persistito in precedenza. Rendering delle schede con nodi e testo, validazione coordinate Nominatim e service worker limitato agli URL pubblici predefiniti del tool.
 - jsPDF aggiornato a 4.2.1 dal registro npm con verifica d'integrità. Corretto il troncamento dei testi lunghi nel PDF. Verificati sintassi JS, file della cache, esclusione delle URL non previste e generazione PDF di prova.
 - Nessuna pubblicazione. Prima del rilascio verificare header effettivi Aruba, mappe con chiave Google abilitata, PDF completo e modalità offline nel browser.
+
+### 2026-12-27 · ReverseFrame, preparazione del collaudo Aruba
+- Pacchetto statico verificato con 41 file, incluso .htaccess. L’indirizzo definitivo rispondeva 404 al controllo. Il pacchetto resta locale.
+- Per collaudare la vista satellitare serve una chiave browser Google Maps JavaScript API abilitata per il dominio. Nessuna chiave inclusa nel pacchetto. Pubblicazione subordinata al collaudo di satellite, PDF e offline.
