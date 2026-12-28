@@ -1852,3 +1852,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Sostituito Google Maps con il livello Foto aeree OpenAerialMap, sovrapposto a OpenStreetMap a partire dallo zoom 14. Aggiornati URL di navigazione del PDF, CSP e cache della PWA. Nessuna chiave richiesta.
 - Verificati accensione e spegnimento del livello, risposta del fornitore in una zona coperta e assenza di foto nella tessera di prova vicino a Lerici. Verificati in locale il recupero HTML dalla cache e l'export PDF completo con tessere non disponibili.
 - Pacchetto statico aggiornato e verificato. Restano collaudo nel browser su Aruba e pubblicazione via link diretto.
+
+### 2026-12-28 · ReverseFrame pubblicato su Aruba
+- URL definitivo https://www.davideluongo.it/ReverseFrame/ verificato in HTTPS con noindex e CSP. Nessun riferimento nel menu o nella sitemap aggiunto. Copia di collaudo spostata in area privata e non raggiungibile al vecchio URL. Lo ZIP statico di caricamento resta nella radice e non contiene patch, chiavi o istruzioni interne.
+- Collaudo browser Aruba a Freetown: sei tessere OpenAerialMap caricate e PDF scaricato e verificato come PDF valido. Tutti i 36 URL della cache rispondono con i contenuti attesi sul link definitivo. Fallback senza rete verificato in locale con interruzione simulata, senza disconnessione effettiva del browser Aruba.
