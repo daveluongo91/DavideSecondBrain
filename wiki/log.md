@@ -1860,3 +1860,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, selezione guidata dalla mappa
 - Solo locale: Scegli sulla mappa apre direttamente il planner con A attivo. Il campo A consente di cercare una zona e centrare la mappa. Il clic sul punto di ripresa A passa a B, con guida persistente sul significato dei punti.
 - Verificati sintassi JavaScript e flusso A → B con test locale simulato. Aggiornata la versione della cache PWA. Aruba invariata.
+
+### 2026-12-29 · ReverseFrame, modalità Giorno e Notte
+- Aggiunto solo in locale il selettore Giorno/Notte. Giorno usa il Sole per anteprima, direzione, allineamenti e PDF. Nasconde filtri lunari e livelli stellari, senza alterarne le impostazioni. Notte ripristina il soggetto precedente.
+- Verificati sintassi JS, ricerca di un allineamento solare reale, esclusione del Sole sotto l’orizzonte e indipendenza dai filtri notturni. Test completo nel browser e pubblicazione non eseguiti. Aggiornata la versione della cache PWA.
