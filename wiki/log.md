@@ -1902,3 +1902,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 
 ### 2026-12-29 · ReverseFrame, link Bortle sul punto A
 - Il link alla Light Pollution Map si aggiorna con latitudine e longitudine di A e apre la mappa centrata sul punto a zoom 12. Controllato il formato usato dalla mappa pubblica e verificata la generazione del link con due coordinate. Cache PWA aggiornata in locale.
+
+### 2026-12-29 · ReverseFrame, terreno sotto l’arco galattico
+- Il Panorama riusa i dati altimetrici dello Sky Composer e proietta il profilo del terreno sotto il cielo. La guida galattica si interrompe dietro il rilievo. In assenza di dati, resta l’orizzonte geometrico con uno stato esplicito.
+- Verificati sintassi, profilo altimetrico di Maramozza e continuità a 360° con un test simulato. Cache PWA aggiornata in locale.
