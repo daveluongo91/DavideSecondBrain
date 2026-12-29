@@ -1864,3 +1864,8 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, modalità Giorno e Notte
 - Aggiunto solo in locale il selettore Giorno/Notte. Giorno usa il Sole per anteprima, direzione, allineamenti e PDF. Nasconde filtri lunari e livelli stellari, senza alterarne le impostazioni. Notte ripristina il soggetto precedente.
 - Verificati sintassi JS, ricerca di un allineamento solare reale, esclusione del Sole sotto l’orizzonte e indipendenza dai filtri notturni. Test completo nel browser e pubblicazione non eseguiti. Aggiornata la versione della cache PWA.
+
+### 2026-12-29 · ReverseFrame, classe Bortle e luci notturne
+- In Notte il riquadro di scatto permette di annotare manualmente la classe Bortle da 1 a 9 per il punto A. La classe è mantenuta durante la sessione per singole coordinate e riportata nel PDF notturno. Nessuna conversione automatica dalle luci al suolo alla qualità del cielo.
+- Il toggle Luci notturne sovrappone NASA Black Marble 2016, con attribuzione e limite di zoom nativo del servizio. Il livello si disattiva passando a Giorno. Aggiornate CSP e versione della cache PWA.
+- Verificati sintassi JS, accensione e spegnimento simulati, separazione delle classi per coordinate e una tessera PNG NASA vicino a Lerici. Modifica solo locale e browser non ancora collaudato.
