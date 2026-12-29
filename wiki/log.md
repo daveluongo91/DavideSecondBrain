@@ -1906,3 +1906,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, terreno sotto l’arco galattico
 - Il Panorama riusa i dati altimetrici dello Sky Composer e proietta il profilo del terreno sotto il cielo. La guida galattica si interrompe dietro il rilievo. In assenza di dati, resta l’orizzonte geometrico con uno stato esplicito.
 - Verificati sintassi, profilo altimetrico di Maramozza e continuità a 360° con un test simulato. Cache PWA aggiornata in locale.
+
+### 2026-12-29 · ReverseFrame, direzione A–B del Panorama
+- Il Panorama ora usa A come punto di osservazione e B come direzione, con ricerca prima di aprire il planner e marker modificabili sulla mappa. Il segmento A–B centra l’inquadratura. Ruotando l’anteprima si aggiorna anche B e il cambio di arco conserva la direzione scelta.
+- Verificati sintassi, punti coincidenti, direzione e rotazione con un test simulato. Cache PWA aggiornata in locale.
