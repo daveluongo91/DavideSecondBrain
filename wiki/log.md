@@ -1929,3 +1929,8 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, aggiornamento su Aruba
 - Pubblicati sul link diretto i formati italiani, la dicitura Arco Via Lattea (sperimentale) e gli aggiornamenti cumulativi del Panorama. Salvata copia dei file pubblici sostituiti prima del rilascio.
 - Verificati HTTPS, noindex, integrità dei dieci file e apertura dell’arco con H-alpha, terreno e doppio arco a 360° nel browser. Il meteo resta limitato all’anteprima locale in attesa di una fonte per la produzione.
+
+### 2026-12-29 · ReverseFrame, planner condiviso per Arco e Allineamento
+- Arco usa il pannello di Allineamento: mappa A/B, impostazioni della fotocamera, Sky Composer, ricerca con finestre, meteo ed export PDF. Restano nel pannello le opzioni specifiche per arco, ampiezza e griglia dei pannelli.
+- La ricerca dell’arco usa centro o anticentro galattico come riferimento. Per doppio arco, seleziona il migliore dei due risultati per giorno. In browser locale verificati apertura condivisa, risultati, profilo altimetrico e doppio arco. Sintassi verificata dopo l’aggiunta della griglia e dell’inclinazione alla vista.
+- Le icone meteo compaiono solo quando ci sono finestre entro 15 giorni e una fonte meteo disponibile. Open-Meteo è abilitato solo nell’anteprima locale. La fonte per il sito pubblico resta da configurare. Modifica non pubblicata.
