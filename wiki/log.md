@@ -1913,3 +1913,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 
 ### 2026-12-29 · ReverseFrame, comandi A–B coerenti
 - Il Panorama riprende da Allineamento i campi Fotocamera e Direzione / paesaggio, il pulsante Aggiorna e i marker A e B. I punti sono modificabili dalla mappa e dai campi. Verificati sintassi, collegamento dei campi e aggiornamento di B in un test simulato. Modifica locale.
+
+### 2026-12-29 · ReverseFrame, H-alpha nel Panorama
+- Aggiunto il livello H-alpha Finkbeiner allo Sky Composer panoramico, con interruttore e intensità regolabile. La proiezione segue punto A, direzione e orario ed è disegnata dietro al terreno.
+- Verificati sintassi, proiezioni a 180°, 270° e 360°, opacità e mantenimento del rendering in Allineamento con test simulati. Modifica locale.
