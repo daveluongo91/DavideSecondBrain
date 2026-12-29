@@ -1917,3 +1917,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, H-alpha nel Panorama
 - Aggiunto il livello H-alpha Finkbeiner allo Sky Composer panoramico, con interruttore e intensità regolabile. La proiezione segue punto A, direzione e orario ed è disegnata dietro al terreno.
 - Verificati sintassi, proiezioni a 180°, 270° e 360°, opacità e mantenimento del rendering in Allineamento con test simulati. Modifica locale.
+
+### 2026-12-29 · ReverseFrame, rendering del cielo panoramico
+- Il Panorama usa lo stesso renderer WebGL di Allineamento per cielo e H-alpha in un unico passaggio, conservando la proiezione cilindrica e il ripiego su CPU. La tela viene ridimensionata solo se cambiano le dimensioni effettive.
+- Verificati sintassi, attesa delle texture, ripiego, impostazioni a 180°, 270° e 360° e intensità H-alpha con un test simulato. Compilazione shader nel browser e prestazioni sul dispositivo da misurare. Modifica locale.
