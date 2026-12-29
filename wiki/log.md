@@ -1884,3 +1884,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame Panorama pubblicato
 - Pubblicati su Aruba Panorama Via Lattea e gli aggiornamenti locali precedenti di ReverseFrame allo stesso link diretto. Verificati in produzione i file serviti, noindex e CSP.
 - Collaudo browser: avvio con A, doppio arco a 360°, disabilitazione del doppio arco a 180° e aggiornamento del conteggio pannelli.
+
+### 2026-12-29 · ReverseFrame, Sky Composer per Panorama
+- Il Panorama locale ora proietta la stessa mappa stellare NASA dello Sky Composer in vista cilindrica a 180°, 270° e 360°, calcolata per punto A, azimut e orario. La traccia estiva/invernale resta come guida disattivabile e come ripiego se non si carica la texture.
+- Verificati sintassi, campionamento delle texture su tutti i FOV, rotazione e riuso del buffer con un test simulato. Aggiornata cache PWA. Aruba invariata, resa browser ancora da verificare.
