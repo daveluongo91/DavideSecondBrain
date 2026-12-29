@@ -1869,3 +1869,8 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - In Notte il riquadro di scatto permette di annotare manualmente la classe Bortle da 1 a 9 per il punto A. La classe è mantenuta durante la sessione per singole coordinate e riportata nel PDF notturno. Nessuna conversione automatica dalle luci al suolo alla qualità del cielo.
 - Il toggle Luci notturne sovrappone NASA Black Marble 2016, con attribuzione e limite di zoom nativo del servizio. Il livello si disattiva passando a Giorno. Aggiornate CSP e versione della cache PWA.
 - Verificati sintassi JS, accensione e spegnimento simulati, separazione delle classi per coordinate e una tessera PNG NASA vicino a Lerici. Modifica solo locale e browser non ancora collaudato.
+
+### 2026-12-29 · ReverseFrame, segnalazioni e proposte
+- Aggiunta in locale una sezione espandibile in fondo a ReverseFrame. Prepara una bozza nel client di posta per info@davideluongo.it con oggetto Reverse Frame Ticket, tipo di richiesta e messaggio.
+- Riportato il 10% di sconto su tutti i workshop nazionali e, per i viaggi internazionali, sul solo compenso fotografico. Aggiornata la versione della cache PWA.
+- Verificati destinatario, oggetto, codifica del messaggio e le due categorie. Nessun invio di prova o pubblicazione.
