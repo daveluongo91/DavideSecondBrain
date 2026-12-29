@@ -1880,3 +1880,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Ampiezze 180°, 270° e 360°. Arco estivo e invernale disponibili sempre, doppio arco solo a 360°. Calcolo del piano galattico in coordinate equatoriali J2000 e proiezione all'ora locale scelta, con indicazione se manca il buio astronomico.
 - Stima separata dei pannelli cielo e foreground per focale, formato, orientamento, copertura verticale e sovrapposizione (40% predefinito). La cucitura del 360° conserva sovrapposizione tra primo e ultimo pannello.
 - Verificati sintassi, centro e anticentro galattico, copertura e chiusura dell'anello, risposta a focale e overlap. Anteprima geometrica senza collaudo browser in questo turno. Cache PWA aggiornata. Aruba invariata.
+
+### 2026-12-29 · ReverseFrame Panorama pubblicato
+- Pubblicati su Aruba Panorama Via Lattea e gli aggiornamenti locali precedenti di ReverseFrame allo stesso link diretto. Verificati in produzione i file serviti, noindex e CSP.
+- Collaudo browser: avvio con A, doppio arco a 360°, disabilitazione del doppio arco a 180° e aggiornamento del conteggio pannelli.
