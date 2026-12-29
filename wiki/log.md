@@ -1899,3 +1899,6 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 
 ### 2026-12-29 · ReverseFrame, riquadri meteo
 - Le finestre entro 15 giorni mostrano data e icona in una griglia adattabile allo schermo. Orario e dettagli meteo restano nella descrizione dell'icona e nel tooltip. Verificati sintassi, formato della data e file serviti in locale. Cache PWA aggiornata.
+
+### 2026-12-29 · ReverseFrame, link Bortle sul punto A
+- Il link alla Light Pollution Map si aggiorna con latitudine e longitudine di A e apre la mappa centrata sul punto a zoom 12. Controllato il formato usato dalla mappa pubblica e verificata la generazione del link con due coordinate. Cache PWA aggiornata in locale.
