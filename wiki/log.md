@@ -1856,3 +1856,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-28 · ReverseFrame pubblicato su Aruba
 - URL definitivo https://www.davideluongo.it/ReverseFrame/ verificato in HTTPS con noindex e CSP. Nessun riferimento nel menu o nella sitemap aggiunto. Copia di collaudo spostata in area privata e non raggiungibile al vecchio URL. Lo ZIP statico di caricamento resta nella radice e non contiene patch, chiavi o istruzioni interne.
 - Collaudo browser Aruba a Freetown: sei tessere OpenAerialMap caricate e PDF scaricato e verificato come PDF valido. Tutti i 36 URL della cache rispondono con i contenuti attesi sul link definitivo. Fallback senza rete verificato in locale con interruzione simulata, senza disconnessione effettiva del browser Aruba.
+
+### 2026-12-29 · ReverseFrame, selezione guidata dalla mappa
+- Solo locale: Scegli sulla mappa apre direttamente il planner con A attivo. Il campo A consente di cercare una zona e centrare la mappa. Il clic sul punto di ripresa A passa a B, con guida persistente sul significato dei punti.
+- Verificati sintassi JavaScript e flusso A → B con test locale simulato. Aggiornata la versione della cache PWA. Aruba invariata.
