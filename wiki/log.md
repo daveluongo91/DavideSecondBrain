@@ -1874,3 +1874,9 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Aggiunta in locale una sezione espandibile in fondo a ReverseFrame. Prepara una bozza nel client di posta per info@davideluongo.it con oggetto Reverse Frame Ticket, tipo di richiesta e messaggio.
 - Riportato il 10% di sconto su tutti i workshop nazionali e, per i viaggi internazionali, sul solo compenso fotografico. Aggiornata la versione della cache PWA.
 - Verificati destinatario, oggetto, codifica del messaggio e le due categorie. Nessun invio di prova o pubblicazione.
+
+### 2026-12-29 · ReverseFrame, Panorama Via Lattea
+- Aggiunta in locale la modalità Panorama all'avvio, con il solo punto A, ricerca zona, mappa e rotazione della proiezione cilindrica tramite trascinamento o azimut.
+- Ampiezze 180°, 270° e 360°. Arco estivo e invernale disponibili sempre, doppio arco solo a 360°. Calcolo del piano galattico in coordinate equatoriali J2000 e proiezione all'ora locale scelta, con indicazione se manca il buio astronomico.
+- Stima separata dei pannelli cielo e foreground per focale, formato, orientamento, copertura verticale e sovrapposizione (40% predefinito). La cucitura del 360° conserva sovrapposizione tra primo e ultimo pannello.
+- Verificati sintassi, centro e anticentro galattico, copertura e chiusura dell'anello, risposta a focale e overlap. Anteprima geometrica senza collaudo browser in questo turno. Cache PWA aggiornata. Aruba invariata.
