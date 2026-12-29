@@ -1896,3 +1896,6 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, meteo per le finestre di scatto
 - Aggiunta in locale la sezione Meteo ai risultati diurni e notturni. Usa il punto A e mostra le previsioni orarie per le finestre future entro 15 giorni da quando si pianifica, con invito a ricontrollarle prima di partire.
 - Verificati soglia dei 15 giorni, assenza di richieste fuori orizzonte e risposta di 384 ore del servizio. Open-Meteo gratuito limitato alla prova locale. Per la produzione serve una fonte abilitata. Aggiornata la cache PWA.
+
+### 2026-12-29 · ReverseFrame, riquadri meteo
+- Le finestre entro 15 giorni mostrano data e icona in una griglia adattabile allo schermo. Orario e dettagli meteo restano nella descrizione dell'icona e nel tooltip. Verificati sintassi, formato della data e file serviti in locale. Cache PWA aggiornata.
