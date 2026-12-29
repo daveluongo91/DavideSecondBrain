@@ -1934,3 +1934,8 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 - Arco usa il pannello di Allineamento: mappa A/B, impostazioni della fotocamera, Sky Composer, ricerca con finestre, meteo ed export PDF. Restano nel pannello le opzioni specifiche per arco, ampiezza e griglia dei pannelli.
 - La ricerca dell’arco usa centro o anticentro galattico come riferimento. Per doppio arco, seleziona il migliore dei due risultati per giorno. In browser locale verificati apertura condivisa, risultati, profilo altimetrico e doppio arco. Sintassi verificata dopo l’aggiunta della griglia e dell’inclinazione alla vista.
 - Le icone meteo compaiono solo quando ci sono finestre entro 15 giorni e una fonte meteo disponibile. Open-Meteo è abilitato solo nell’anteprima locale. La fonte per il sito pubblico resta da configurare. Modifica non pubblicata.
+
+### 2026-12-29 · ReverseFrame, meteo pubblico su Aruba
+- Attivati i riquadri meteo in produzione tramite API sullo stesso dominio e Visual Crossing senza chiave. Il backend conserva le risposte per 30 minuti, limita le richieste a monte e non inoltra l’IP dei visitatori. Fonte attribuita nei riquadri.
+- Usa i dati orari disponibili e quelli giornalieri per il resto dell’orizzonte di 15 giorni, con etichetta distinta. Verificati dal browser pubblico 15 riquadri, tooltip orario e giornaliero e avviso di ricontrollo. Verificati inoltre rifiuto delle coordinate non valide e aggiornamento della cache PWA.
+- Rilascio mirato al meteo, con copie dei due file pubblici sostituiti. Il planner unificato resta nella copia locale.
