@@ -1910,3 +1910,6 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, direzione A–B del Panorama
 - Il Panorama ora usa A come punto di osservazione e B come direzione, con ricerca prima di aprire il planner e marker modificabili sulla mappa. Il segmento A–B centra l’inquadratura. Ruotando l’anteprima si aggiorna anche B e il cambio di arco conserva la direzione scelta.
 - Verificati sintassi, punti coincidenti, direzione e rotazione con un test simulato. Cache PWA aggiornata in locale.
+
+### 2026-12-29 · ReverseFrame, comandi A–B coerenti
+- Il Panorama riprende da Allineamento i campi Fotocamera e Direzione / paesaggio, il pulsante Aggiorna e i marker A e B. I punti sono modificabili dalla mappa e dai campi. Verificati sintassi, collegamento dei campi e aggiornamento di B in un test simulato. Modifica locale.
