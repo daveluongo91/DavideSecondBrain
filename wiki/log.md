@@ -1921,3 +1921,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, rendering del cielo panoramico
 - Il Panorama usa lo stesso renderer WebGL di Allineamento per cielo e H-alpha in un unico passaggio, conservando la proiezione cilindrica e il ripiego su CPU. La tela viene ridimensionata solo se cambiano le dimensioni effettive.
 - Verificati sintassi, attesa delle texture, ripiego, impostazioni a 180°, 270° e 360° e intensità H-alpha con un test simulato. Compilazione shader nel browser e prestazioni sul dispositivo da misurare. Modifica locale.
+
+### 2026-12-29 · ReverseFrame, date italiane e arco sperimentale
+- Allineamento e Panorama accettano GG/MM/AAAA e HH:MM a 24 ore indipendentemente dalla lingua del browser. La data di partenza della ricerca usa lo stesso ordine. Il menu mostra Arco Via Lattea (sperimentale).
+- Verificati sintassi, conversioni, data bisestile, date non valide, orario a 24 ore e cambio ora legale. Modifica locale.
