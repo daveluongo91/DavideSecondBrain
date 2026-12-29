@@ -1925,3 +1925,7 @@ Pubblicato su Aruba il commit sito a154c2a. Cache svuotata. Verificato nel brows
 ### 2026-12-29 · ReverseFrame, date italiane e arco sperimentale
 - Allineamento e Panorama accettano GG/MM/AAAA e HH:MM a 24 ore indipendentemente dalla lingua del browser. La data di partenza della ricerca usa lo stesso ordine. Il menu mostra Arco Via Lattea (sperimentale).
 - Verificati sintassi, conversioni, data bisestile, date non valide, orario a 24 ore e cambio ora legale. Modifica locale.
+
+### 2026-12-29 · ReverseFrame, aggiornamento su Aruba
+- Pubblicati sul link diretto i formati italiani, la dicitura Arco Via Lattea (sperimentale) e gli aggiornamenti cumulativi del Panorama. Salvata copia dei file pubblici sostituiti prima del rilascio.
+- Verificati HTTPS, noindex, integrità dei dieci file e apertura dell’arco con H-alpha, terreno e doppio arco a 360° nel browser. Il meteo resta limitato all’anteprima locale in attesa di una fonte per la produzione.
